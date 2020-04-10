@@ -145,6 +145,7 @@ Cara agar Aplikasi dapat di jalankan di dalam website adalah dengan melakukan la
 
 Setelah melakukan langkah-langkah di atas maka kita dapat mengakses aplikasi Angular yang telah kita buat dengan mengakses alamat "https://localhost/buku-alamat/" pada browser kita, maka hasil nya adalah sebagai berikut ini
 1. Menambah data
+
 Untuk menambah data klik "Tambah Alamat"
 
 ![32](https://user-images.githubusercontent.com/62319995/78966933-4fbfc700-7b2b-11ea-9ab1-c020a93169e8.JPG)
@@ -161,6 +162,7 @@ Dan data baru yang telah di buat akan muncul pada list seperti di bawah ini
 ![35](https://user-images.githubusercontent.com/62319995/78966944-551d1180-7b2b-11ea-9ebf-01e5f3cca0bb.JPG)
 
 2. Mengedit data
+
 Untuk mengedit data, buka trigger di samping data yang akan di edit, kemudian klik "edit"
 
 ![36](https://user-images.githubusercontent.com/62319995/78966949-56e6d500-7b2b-11ea-884c-64fec2b4cddb.JPG)
@@ -170,6 +172,7 @@ Setelah itu edit data sesuai dengan yang diinginkan, dan klik "simpan", maka sec
 ![37](https://user-images.githubusercontent.com/62319995/78966950-58180200-7b2b-11ea-8817-493abfc9e71b.JPG)
 
 3. Menhhapus data
+
 Untuk menghapus data, buka trigger di samping data yang akan di hapus, kemudian klik "delete"
 
 ![38](https://user-images.githubusercontent.com/62319995/78966953-59492f00-7b2b-11ea-97d7-4095a218a60c.JPG)
